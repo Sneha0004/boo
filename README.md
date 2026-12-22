@@ -4,7 +4,7 @@ A grumpy pixel ghost that lives on your desktop and carries messages between two
 
 | Folder | What it is | State |
 | --- | --- | --- |
-| `boo-server` | The server between the two Boos (Hono on Cloudflare Workers) | Works, not online yet |
+| `boo-server` | The server between the two Boos (Hono on Cloudflare Workers) | Works |
 | `boo-windows` | Boo for Windows, C++ | Messages and pairing work |
 | `boo-mac` | Boo for Mac, Swift | The original. No messages yet |
 | `reference` | Pictures and recordings the Windows version is checked against | |
@@ -40,3 +40,4 @@ On the Mac this comes with the update that adds messages.
 - Mac: `xcode-select --install` once, then `boo-mac/build.sh`. The result is `boo-mac/build/Boo.app`.
 
 To try messages on one Windows PC: `npm install` in `boo-server`, build Boo, then open `Try messages.cmd`.
+Set `BOO_CODE` to a pairing code first to try it through the online server.
